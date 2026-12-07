@@ -1,0 +1,10 @@
+node_modules/
+dist/
+*.local
+.DS_Store
+dev-dist/
+coverage/
+.vite/
+.env*
+*.log
+.claude/launch.json
